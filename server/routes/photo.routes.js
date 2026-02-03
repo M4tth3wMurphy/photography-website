@@ -1,5 +1,5 @@
 import { Router } from 'express';
-import { getPublicPhotos, getFeaturedPhotos, getPhotoById } from "../controllers/photo.controller";
+import { getPublicPhotos, getFeaturedPhotos, getPhotoById } from "../controllers/photo.controller.js";
 
 const router = Router();
 

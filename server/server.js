@@ -8,6 +8,7 @@ import { notFound, errorHandler } from "./middleware/error.middleware.js";
 import healthRoutes from "./routes/health.routes.js";
 import photoRoutes from "./routes/photo.routes.js";
 import authRoutes from "./routes/auth.routes.js";
+import albumRoutes from "./routes/album.routes.js";
 
 dotenv.config();
 
@@ -23,6 +24,7 @@ app.use(morgan("dev"));
 app.use("/api/health", healthRoutes);
 app.use("/api/photos", photoRoutes);
 app.use("/api/auth", authRoutes);
+app.use("/api/albums", albumRoutes);
 
 app.use(notFound);
 app.use(errorHandler);

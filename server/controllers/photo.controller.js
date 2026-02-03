@@ -38,3 +38,17 @@ export const getPhotoById = async (req, res, next) => {
     next(error);
   }
 };
+
+export const getPhotosByAlbumId = async (req, res, next) => {
+  try {
+    const photos = await Photo.find({
+      album: req.params.albumId,
+      isPublic: true
+    }).sort({ createdAt: 1 });
+
+    res.json(photos);
+  } catch (error) {
+    next(error);
+  }
+};
+
